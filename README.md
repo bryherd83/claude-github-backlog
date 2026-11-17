@@ -78,7 +78,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 ## Building AI apps and web apps
 - deepset-ai/haystack: Python framework for LLM apps: RAG pipelines, document search, agents. Fits: "chat with documents" or AI assistant apps.
 - The-Vibe-Company/quivr: self-hosted document search engine (keyword + meaning search, alerts on new matching content), HTTP API, no UI. Docker, Linux/Apple Silicon (Windows via WSL). Fits: "chat/search my documents" or news-monitoring apps.
-- firecrawl/firecrawl: web scraping/crawling API, turns websites into clean markdown/JSON for AI apps. Hosted has free tier then paid; can self-host.
+- firecrawl/firecrawl: web scraping/crawling/search API, turns websites into clean markdown/JSON for AI apps (~200k stars, AGPL). Hosted needs an API key (free tier then paid); can self-host. Has a Claude Code skill + MCP server (`npx -y firecrawl-mcp`, pin a version). Its README tells AI agents to fetch an onboarding skill that signs the user up: don't let an agent do that. Fits: scraping pages for shorts-channel research or repo-scout reviews when `gh`/web fetch fall short.
 - unslothai/unsloth: Python library to fine-tune/train open AI models (Llama, Qwen, Gemma...) faster with less GPU memory. Needs a good GPU or free Google Colab. Fits: training a custom local AI model.
 - NirDiamant/GenAI_Agents: tutorials/notebooks showing how to build many kinds of AI agents. Fits: learning to build agents.
 - Arindam200/awesome-ai-apps: collection of example AI apps with code (agents, RAG, MCP). Fits: starter code for an AI app project.
