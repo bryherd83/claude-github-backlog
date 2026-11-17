@@ -60,6 +60,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - iOfficeAI/OfficeCLI: free CLI (+MCP) to read/edit/create .docx/.xlsx/.pptx without Office installed; JSON output, renders to PNG to check results. Fits: class reports, diagrams docs, slide decks.
 
 ## Video and shorts-channel
+- zakariaf/cinecode: Claude Code plugin that turns a JSON storyboard into an animated MP4 with subtitles, all drawn and synthesized in code (no image/music models). Node 20 + ffmpeg; Gemini key only for voices. Writes films/ and out/ into the project; a film's custom.mjs runs code, so review third-party films. Small (31 stars). Fits: shorts-channel, app demo videos.
 - OpenMontageInc/OpenMontage: AI video production inside Claude Code (research, script, assets, edit, render via FFmpeg/Remotion). Free offline TTS + stock footage; paid providers optional. AGPL-3.0. Fits the shorts-channel project.
 - nexu-io/openmotion: free local motion-graphics video studio (CapCut/Claude Motion alternative): copies a reference video's style into editable HTML/GSAP scenes, renders MP4 for Shorts/Reels/TikTok. Connects to Claude Code via MCP; AI media optional with own paid keys. Keeps projects outside repos. Fits shorts-channel.
 - JuneYaooo/rea-video: skill that breaks a video down shot by shot (filmed vs AI vs code-made, how to remake each shot), outputs a report + VIDEO.md. Free offline mode; Python + ffmpeg. Detailed docs Chinese. Fits shorts-channel: study viral videos, then remake with OpenMotion/hypit.
