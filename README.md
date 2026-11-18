@@ -52,6 +52,8 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - bergside/awesome-design-skills + bergside/typeui: design style skills for web front-ends (`npx typeui.sh pull <name>`).
 - Leonxlnx/taste-skill: skill for distinctive company/landing websites.
 - homarr-labs/dashboard-icons: thousands of free app/service logos (SVG/PNG/WEBP, light/dark) via CDN, made for homelab dashboards. Fits: dashboards or apps showing logos of services.
+- pbakaus/impeccable: design-vocabulary skill pack for coding agents (polish, bolder, critique, audit commands; catches AI-slop UI). Web front-end focused, Apache-2.0, very active. Overlaps installed antislop-ui / ui-ux-pro-max. Fits: polishing web UIs.
+- Nutlope/hallmark: anti-AI-slop design skill for Claude Code, Cursor, Codex. MIT. Overlaps impeccable and installed antislop-ui; pick one. Fits: web UIs that look AI-made.
 - Kahabk/Ai-UI-Generator: Gemini landing-page generator. Early hobby repo, low value.
 
 ## Presentations and Office files
