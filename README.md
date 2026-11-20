@@ -43,6 +43,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - ciembor/agent-rules-books: coding rules distilled from classic books (Clean Code, Refactoring, Clean Architecture, Code Complete, Pragmatic Programmer, DDD, Legacy Code...), each in nano/mini/full size. Install single skills `-g`. Fits: OOP/software-engineering classes (pairs with Greenwell's course notes), refactoring.
 - miqdadbadjuber/anti-slop: 40-rule filter skill that strips generic "AI-looking" UI, copy and code comments (PASS/FAIL report; add-ons for UI, copy, accessibility, mobile, comments). Install home scope, not project. Fits: making AI-built work not look AI-made.
 - conorbronsdon/avoid-ai-writing: skill that finds and rewrites "AI-sounding" phrasing (filler words, clichés, formulaic structure) in text. Overlaps anti-slop (which also covers UI/code). Fits: blog posts, video scripts, emails.
+- mattpocock/skills: Matt Pocock's engineering-process skills for coding with AI (planning, TDD, review), MIT, very popular. Overlaps superpowers (installed). Fits: any coding project.
 
 ## UI and design
 - dickwu/apple-design-skill: design reviewer skill grounded in Apple's Human Interface Guidelines (123 HIG pages + Liquid Glass guide, accessibility). Stacks: SwiftUI, Flutter, React Native, Electron, Tauri (no JavaFX, but principles carry over). Install `-g`. Fits: glassy Apple-style UIs, e.g. IS350 JavaFX GUI review.
@@ -77,6 +78,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - shinyobjectz/raea: Rust/Bevy engine that renders videos, motion graphics, 3D scenes and games written in React/TS, on your own GPU; desktop app, Claude skill. Very young (v0.1.x), Windows least tested. Security: installer is curl|sh / irm|iex (check checksums first), agent-written code runs locally. Fits shorts-channel, small games.
 - mvanhorn/last30days-skill: `/last30days <topic>` researches the last 30 days on Reddit, HN, Polymarket, GitHub, YouTube, Yahoo Finance etc. and writes a cited brief. Free sources work with no keys; X/TikTok/web search need keys. Fits: trend research for shorts-channel, market news for the stock app. Install `-g`. Uses Claude usage per run.
 - ScrapeCreators/social-media-research-skills: skills that research TikTok/Instagram/YouTube/X etc. (trends, creators, top posts) through the ScrapeCreators API (free credits, then paid). Made to sell that API. Fits shorts-channel research; last30days-skill covers similar ground with more free sources.
+- lemomo-ai/lemo-opuscar: 99 film styles made entirely in code, each with a demo film; gallery https://lemomo-ai.github.io/lemo-opuscar/ . Code MIT, docs CC BY-NC with an extra permission for making your own commercial films. Needs /effort high, so heavy on the shared plan. Fits: picking an art style for the history channel.
 
 ## Games and 3D
 - IvanMurzak/Unity-MCP: MCP server + Unity plugin so Claude Code can work inside the Unity Editor (create/edit GameObjects, scenes, C# scripts, run tests, read console). Fits: Unity game projects (not Roblox).
@@ -104,6 +106,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - coreyhaines31/marketingskills: Claude Code skills for marketing (copywriting, SEO, landing-page conversion, email, ads, launch, pricing). Fits: promoting shorts-channel or a SaaS launch.
 - irinabuht12-oss/marketing-skills: 49 free marketing skills focused on paid ads audits (Google/Meta/LinkedIn/Reddit Ads), A/B tests, SEO, email. Made by Ryze AI to sell its paid live-data connector (skip the connector). Use coreyhaines31/marketingskills first; this one only if running paid ads.
 - ethanplusai/sellbird: AI cold-email sales tool (finds leads, writes, sends, handles replies) run through Claude Code. CAUTION: heavy usage on the shared plan, spam/deliverability and anti-spam-law risk, provider ToS unclear for automated use. Keep the approval outbox on; never autopilot. Fits: only a real business doing B2B sales.
+- coreyhaines31/marketingskills: 53 marketing skills (CRO, copywriting, SEO, ads, email, analytics), MIT. Install single skills only. Fits: a product or site that needs marketing.
 
 ## Security (authorized use only)
 - mukul975/Anthropic-Cybersecurity-Skills: community (NOT official Anthropic) library of 817 security skills (cloud, SOC, threat hunting, forensics, web app security, incident response), mapped to MITRE ATT&CK/NIST. Includes offensive techniques: authorized testing/coursework only. Fits: cybersecurity classes, securing own apps. Install single skills only.
