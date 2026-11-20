@@ -102,6 +102,17 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - nanocoai/nanoclaw: small self-hosted personal AI assistant (Claude agents in containers) you chat with through WhatsApp/Telegram etc., with memory and scheduled tasks. Runs on its own, so it keeps using the shared plan; links your messaging accounts. Fits: a personal assistant bot project.
 - milind-soni/OpenMausBot: Electron chat app where each "bot" is an agent (runs claude/codex/grok CLIs) with tools, 500+ apps via Composio, optional control of a cloud desktop, VM or your own PC. Early; Windows build unsigned; keys stored in plaintext config. Risky: can run commands on your PC. Only use in a VM.
 
+## Free self-hosted replacements for paid apps
+From a TikTok carousel (2026-11-20). Star counts are the carousel's claims, not checked; run the security checklist before any install.
+- AppFlowy-IO/AppFlowy: Notion replacement (notes, docs, wikis) with local AI models; imports a Notion export. AGPL-3.0.
+- calcom/cal.com: Calendly replacement; booking pages synced with Google/Outlook on your own domain. MIT. Fits: client booking on any business site.
+- opf/openproject: Asana replacement; tasks, Gantt charts, agile boards on your own server. GPL-3.0.
+- OpenWhispr/openwhispr: Wispr Flow replacement; offline dictation into any app with local Whisper/Parakeet. MIT. Fits: Ultron's mic input without sending audio out.
+- CapSoftware/Cap: Loom replacement; screen + camera recording with share links, Mac and Windows.
+- debpalash/VoiceStudio: ElevenLabs replacement; local voice cloning. AGPL-3.0. Suspicious: the claimed 104k stars for a personal-account repo needs checking before trust. Clone only voices you have the right to use.
+- chatwoot/chatwoot: Intercom replacement; live chat, email, WhatsApp, Instagram in one inbox.
+- Anil-matcha/Open-Generative-AI: Higgsfield replacement; one UI for image and video models, your own API keys or local. MIT. Fits: shorts-channel. Cloud models bill your key: cap spend.
+
 ## Marketing and sales
 - coreyhaines31/marketingskills: Claude Code skills for marketing (copywriting, SEO, landing-page conversion, email, ads, launch, pricing). Fits: promoting shorts-channel or a SaaS launch.
 - irinabuht12-oss/marketing-skills: 49 free marketing skills focused on paid ads audits (Google/Meta/LinkedIn/Reddit Ads), A/B tests, SEO, email. Made by Ryze AI to sell its paid live-data connector (skip the connector). Use coreyhaines31/marketingskills first; this one only if running paid ads.
