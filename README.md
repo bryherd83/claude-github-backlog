@@ -26,6 +26,10 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - gsd-build/get-shit-done: spec-driven workflow for Claude Code (/gsd commands: research, plan, execute in phases with subagents). Writes a .planning/ folder into the project; subagents use lots of usage. Fits: big solo projects built from scratch.
 - ruvnet/ruflo (was Claude Flow): runs swarms of 100+ Claude Code agents with memory, hooks, MCP. WARNING: burns lots of usage on the shared $20 plan; `init` writes .claude/, .claude-flow/, CLAUDE.md into the project. Only for big jobs, try on a throwaway project first.
 - cobusgreyling/loop-engineering: patterns + npm CLI (`@cobusgreyling/loop`) for agents that run unattended on a loop (daily issue triage, PR babysitter, CI fixer, dependency updates) via GitHub Actions. Unattended runs burn the shared plan. Fits: maintaining an active GitHub repo with many issues/PRs.
+- garrytan/gstack: Garry Tan's Claude Code setup, 23 opinionated tools acting as CEO, designer, eng manager, release manager, QA (MIT, ~142K stars). Big pack, so it costs context every session; pick single tools. Fits: solo product builds.
+- jarrodwatts/claude-hud: Claude Code plugin status line showing context used, active tools, running agents and todo progress (MIT). Read-only display. Fits: watching how fast the shared plan's context fills.
+- nidhinjs/prompt-master: skill that turns a messy idea into a full prompt for any AI tool (MIT). Fits: writing prompts for other models (image, video, other chatbots).
+- RobMitt/grill-me-skill: /grill-me skill that keeps asking questions until the plan is clear. NO LICENSE: read only, don't copy. Overlaps superpowers:brainstorming (installed).
 
 ## Skill catalogs and marketplaces
 - travisvn/awesome-claude-skills: curated list of Claude skills (official Anthropic ones + community) and how to use them. Fits: finding a skill for a task before building one.
@@ -55,6 +59,7 @@ Higher-risk entries: OpenMausBot, ruflo, nanoclaw, sellbird (act on their own); 
 - pbakaus/impeccable: design-vocabulary skill pack for coding agents (polish, bolder, critique, audit commands; catches AI-slop UI). Web front-end focused, Apache-2.0, very active. Overlaps installed antislop-ui / ui-ux-pro-max. Fits: polishing web UIs.
 - Nutlope/hallmark: anti-AI-slop design skill for Claude Code, Cursor, Codex. MIT. Overlaps impeccable and installed antislop-ui; pick one. Fits: web UIs that look AI-made.
 - Kahabk/Ai-UI-Generator: Gemini landing-page generator. Early hobby repo, low value.
+- Motionsites-AI/claude-skill: skill with 700+ cinematic landing-page designs Claude learns from (license not stated, check before copying). Overlaps hallmark/impeccable/taste-skill. Fits: flashy marketing sites.
 
 ## Presentations and Office files
 - zarazhangrui/frontend-slides: Claude Code skill that makes animated single-file HTML slide decks (can convert PowerPoint). Fits: class/project presentations.
