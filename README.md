@@ -124,3 +124,6 @@ From a TikTok carousel (2026-11-20). Star counts are the carousel's claims, not 
 ## Security (authorized use only)
 - mukul975/Anthropic-Cybersecurity-Skills: community (NOT official Anthropic) library of 817 security skills (cloud, SOC, threat hunting, forensics, web app security, incident response), mapped to MITRE ATT&CK/NIST. Includes offensive techniques: authorized testing/coursework only. Fits: cybersecurity classes, securing own apps. Install single skills only.
 - elementalsouls/Claude-BugHunter: ~83 bug-bounty skills/commands for Claude Code (recon, vuln patterns from ~681 HackerOne reports, report writing, Burp MCP). Only for assets you own or have written permission to test (bug bounty scope). Fits: cybersecurity classes, legit bug bounties.
+
+## Repo-scout picks
+- denisneuf/python-amazon-ad-api: Python wrapper for the Amazon Advertising API (Sponsored Products campaigns, reports, multi-account credentials), MIT, on PyPI. Needs Ads API onboarding. Fits: amazon-ppc audits and bid changes.
